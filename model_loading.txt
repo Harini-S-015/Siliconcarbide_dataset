@@ -1,0 +1,5 @@
+loaded_model = XGBRegressor()
+
+loaded_model.load_model(
+    'SiC_XGBoost_Model.json'
+)
